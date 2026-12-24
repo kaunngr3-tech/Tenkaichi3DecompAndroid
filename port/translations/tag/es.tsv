@@ -927,3 +927,5 @@ Raise the radar above the corner, for example to clear a touch stick.	Sube el ra
 Also show teammates, as small steady blue dots.	Muestra también a los aliados, como pequeños puntos azules fijos.
 Trails	Estelas
 Trails and numbers	Estelas y números
+Active Ragdolls	Física de impactos
+Offline only. Fighters tumble after launches and struggle to stay up when exhausted or at 30% health or less.	Solo sin conexión. Los luchadores caen rodando al salir lanzados y les cuesta seguir en pie si están agotados o con 30% de vida o menos.

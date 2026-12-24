@@ -101,7 +101,8 @@
  X(RADAR_SPEED,"tag_radar_speed","Radar Enemy Speed",4,0,2,1,2,"Off, movement trails, or trails and speed numbers.") \
  X(RADAR_SIZE,"tag_radar_size","Radar Size",4,60,160,10,100,"Size of the Dragon Radar, in percent.") \
  X(RADAR_LIFT,"tag_radar_lift","Radar Height",4,0,50,5,0,"Raise the radar above the corner, for example to clear a touch stick.") \
- X(RADAR_ALLIES,"tag_radar_allies","Radar Shows Allies",4,0,1,1,0,"Also show teammates, as small steady blue dots.")
+ X(RADAR_ALLIES,"tag_radar_allies","Radar Shows Allies",4,0,1,1,0,"Also show teammates, as small steady blue dots.") \
+ X(ACTIVE_RAGDOLLS,"tag_active_ragdolls","Active Ragdolls",1,0,1,1,0,"Offline only. Fighters tumble after launches and struggle to stay up when exhausted or at 30% health or less.")
 #define TAG_OPTION_ENUM(id,key,label,group,min,max,step,def,help) TAG_OPT_##id,
 enum {
     TAG_OPTION_LIST(TAG_OPTION_ENUM)

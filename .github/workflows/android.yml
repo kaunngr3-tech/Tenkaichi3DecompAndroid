@@ -98,6 +98,14 @@ jobs:
           sh .github/annotate.sh engine_build.txt notice
           ls -la android/app/src/main/jniLibs/arm64-v8a
 
+      # Active Ragdolls (port/physics/): MuJoCo and the ImpactPhysics module
+      - name: Ragdoll physics
+        working-directory: .
+        run: |
+          command -v ninja || sudo apt-get install -y ninja-build
+          ANDROID_NDK_HOME="$ANDROID_NDK_LATEST_HOME" sh port/physics/build_android.sh > physics.txt 2>&1 || { tail -60 physics.txt; exit 1; }
+          ls -la android/app/src/main/jniLibs/arm64-v8a
+
       # Budokai Tenkaichi 2 (bt2/, libbt2.so): only where its code was generated from a disc image. That code never
       # goes into this public repository (bt2/docs/project/LEGAL.md); a private copy that holds bt2/game/generated
       # builds the APK with both games (libbt2.so makes its startup inputs from the player's disc). Without it
